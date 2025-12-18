@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirim Email | Kindly Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Kirim Email</span>
+            <a class="header-action" href="pengguna.html">← Kembali</a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Notifikasi Email</span>
+                <h1>Kirim pesan notifikasi ke email pengguna</h1>
+                <p>Buat pesan yang informatif dan ramah untuk pengguna Kindly.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Pilih Penerima</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label for="penerima">Kategori Penerima</label>
+                        <select id="penerima" name="penerima">
+                            <option>Semua Pengguna</option>
+                            <option>Admin</option>
+                            <option>Moderator</option>
+                            <option>User Remaja</option>
+                            <option>Pilih Manual</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Isi Pesan</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label for="subjek">Subjek Email</label>
+                        <input type="text" id="subjek" name="subjek" placeholder="Contoh: Update Terbaru dari Kindly" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="pesan">Isi Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="8" placeholder="Tulis pesan yang ingin dikirim ke pengguna..." required></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label for="template">Template Pesan (Opsional)</label>
+                        <select id="template" name="template">
+                            <option>Pilih template...</option>
+                            <option>Notifikasi Update Sistem</option>
+                            <option>Pengumuman Kampanye Baru</option>
+                            <option>Reminder Aktivitas</option>
+                            <option>Pemberitahuan Penting</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="kirimEmail()">Kirim Email</button>
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='pengguna.html'">Batal</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Preview Pesan</h2>
+                <div style="padding: 1rem; background: rgba(174, 225, 249, 0.2); border-radius: 12px; min-height: 100px;">
+                    <p id="preview-pesan" style="margin: 0; color: #46566d;">Preview pesan akan muncul di sini...</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <script>
+        const pesanInput = document.getElementById('pesan');
+        const previewPesan = document.getElementById('preview-pesan');
+
+        pesanInput.addEventListener('input', function() {
+            previewPesan.textContent = this.value || 'Preview pesan akan muncul di sini...';
+        });
+
+        function kirimEmail() {
+            const subjek = document.getElementById('subjek').value;
+            const pesan = document.getElementById('pesan').value;
+            
+            if (!subjek || !pesan) {
+                alert('Mohon lengkapi subjek dan isi pesan.');
+                return;
+            }
+            
+            alert('Email berhasil dikirim ke semua penerima!');
+            window.location.href = 'pengguna.html';
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerita Positif | Kindly</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Cerita Positif</span>
+            <span class="header-action">💖</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Ruang Cerita</span>
+                <h1>Berbagi Kisah yang Menguatkan</h1>
+                <p>Dengarkan pengalaman teman-temanmu dan bagikan cerita yang bisa membantu orang lain merasa tidak sendirian.</p>
+                <button class="btn btn-primary" onclick="document.getElementById('form-cerita').scrollIntoView({behavior:'smooth'});">Tulis Cerita</button>
+            </section>
+
+            <section class="list-stack">
+                <article class="card">
+                    <span class="tag">Oleh: Raka, 16</span>
+                    <h3>Mendapat Teman Baik di Klub Musik</h3>
+                    <p>Awalnya aku takut ikut ekstrakurikuler karena trauma, tapi klub musik jadi ruang aman di mana aku merasa dihargai.</p>
+                    <div class="meta-info" style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+                        <button class="btn-love" data-love-id="cerita1" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">128</span>
+                        </button>
+                        <span>💬 12 tanggapan</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <span class="tag">Oleh: Dina, 17</span>
+                    <h3>Guru BK yang Menerima Tanpa Menghakimi</h3>
+                    <p>Aku berani bercerita karena Bu Rina selalu mendengarkan dengan hati dan membantuku membuat rencana menghadapi bullying.</p>
+                    <div class="meta-info" style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+                        <button class="btn-love" data-love-id="cerita2" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">96</span>
+                        </button>
+                        <span>💬 8 tanggapan</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <span class="tag">Oleh: Arum, 15</span>
+                    <h3>Kampanye #TemanBaik Mengubah Kelas</h3>
+                    <p>Kelas kami sepakat memberi apresiasi harian. Suasananya jadi jauh lebih hangat dan saling mendukung!</p>
+                    <div class="meta-info" style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+                        <button class="btn-love" data-love-id="cerita3" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">143</span>
+                        </button>
+                        <span>💬 22 tanggapan</span>
+                    </div>
+                </article>
+            </section>
+
+            <section id="form-cerita" class="card">
+                <span class="badge">Kirim Ceritamu</span>
+                <div class="input-group">
+                    <label for="judul-cerita">Judul Cerita</label>
+                    <input type="text" id="judul-cerita" name="judul-cerita" placeholder="Contoh: Aku Menemukan Sahabat Baru">
+                </div>
+                <div class="input-group">
+                    <label for="isi-cerita">Bagikan Ceritamu</label>
+                    <textarea id="isi-cerita" name="isi-cerita" placeholder="Tulis pengalamanmu di sini..."></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="file-pdf">Lampirkan File PDF (Opsional)</label>
+                    <input type="file" id="file-pdf" name="file-pdf" accept=".pdf" style="padding: 0.5rem;">
+                    <small style="font-size:0.85rem; color:#54657a;">Maksimal 5MB</small>
+                </div>
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="button" id="btn-kirim-cerita" onclick="kirimCerita()">Kirim Cerita</button>
+                    <div id="feedback-message" style="display: none; margin-top: 0.5rem; padding: 0.8rem; border-radius: 12px; background: rgba(174, 225, 249, 0.3); color: #1b2a41; font-weight: 600; font-size: 0.9rem;"></div>
+                    <span style="font-size:0.85rem; color:#54657a; margin-top: 0.5rem; display: block;">Semua cerita akan direview moderator sebelum tayang.</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <style>
+        .btn-love {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            transition: all 0.2s ease;
+            font-size: 1rem;
+        }
+        .btn-love:hover {
+            background: rgba(255, 214, 224, 0.3);
+        }
+        .btn-love.loved .love-icon {
+            filter: grayscale(0);
+        }
+        .btn-love:not(.loved) .love-icon {
+            filter: grayscale(1);
+        }
+        .btn-love.loved .love-icon::before {
+            content: '❤️';
+        }
+        .btn-love:not(.loved) .love-icon::before {
+            content: '🤍';
+        }
+        .love-icon {
+            font-size: 1.2rem;
+            transition: transform 0.2s ease;
+        }
+        .btn-love.loved .love-icon {
+            transform: scale(1.2);
+        }
+        .love-count {
+            font-weight: 600;
+            color: #2f3a4a;
+        }
+        .btn-love.loved .love-count {
+            color: #c0392b;
+        }
+    </style>
+    <script>
+        function kirimCerita() {
+            const btn = document.getElementById('btn-kirim-cerita');
+            const feedback = document.getElementById('feedback-message');
+            const judul = document.getElementById('judul-cerita').value;
+            const isi = document.getElementById('isi-cerita').value;
+
+            if (!judul || !isi) {
+                feedback.style.display = 'block';
+                feedback.style.background = 'rgba(255, 158, 158, 0.25)';
+                feedback.style.color = '#a52929';
+                feedback.textContent = '⚠️ Mohon lengkapi judul dan isi cerita terlebih dahulu.';
+                return;
+            }
+
+            btn.disabled = true;
+            btn.textContent = 'Mengirim...';
+            feedback.style.display = 'block';
+            feedback.style.background = 'rgba(174, 225, 249, 0.3)';
+            feedback.style.color = '#1b2a41';
+            feedback.textContent = '✅ Cerita berhasil dikirim! Tim moderator akan meninjau ceritamu dalam 1-2 hari kerja.';
+
+            setTimeout(() => {
+                btn.disabled = false;
+                btn.textContent = 'Kirim Cerita';
+                document.getElementById('judul-cerita').value = '';
+                document.getElementById('isi-cerita').value = '';
+                document.getElementById('file-pdf').value = '';
+            }, 2000);
+        }
+
+        function toggleLove(btn) {
+            const isLoved = btn.classList.contains('loved');
+            const countEl = btn.querySelector('.love-count');
+            let count = parseInt(countEl.textContent);
+
+            if (isLoved) {
+                btn.classList.remove('loved');
+                count--;
+            } else {
+                btn.classList.add('loved');
+                count++;
+            }
+            countEl.textContent = count;
+        }
+    </script>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">🏠</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📰</span>
+            <span>Artikel</span>
+        </a>
+        <a class="nav-item active" href="cerita.html" aria-current="page">
+            <span class="icon">📖</span>
+            <span>Cerita</span>
+        </a>
+        <a class="nav-item" href="kampanye.html">
+            <span class="icon">📣</span>
+            <span>Kampanye</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+

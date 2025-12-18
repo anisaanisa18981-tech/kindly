@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Artikel | Kindly Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Tambah Artikel</span>
+            <a class="header-action" href="artikel.html">← Kembali</a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Artikel Baru</span>
+                <h1>Buat artikel edukatif baru</h1>
+                <p>Artikel yang informatif dan mudah dipahami akan membantu remaja memahami topik anti-bullying.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Informasi Artikel</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label for="judul">Judul Artikel</label>
+                        <input type="text" id="judul" name="judul" placeholder="Contoh: Mengenal Tanda-Tanda Bullying" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="kategori">Kategori</label>
+                        <select id="kategori" name="kategori">
+                            <option>Edukasi</option>
+                            <option>Mental Health</option>
+                            <option>Komunitas</option>
+                            <option>Tips Praktis</option>
+                            <option>Motivasi</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="penulis">Penulis</label>
+                        <input type="text" id="penulis" name="penulis" placeholder="Nama penulis atau relawan">
+                    </div>
+                    <div class="input-group">
+                        <label for="isi">Isi Artikel</label>
+                        <textarea id="isi" name="isi" rows="12" placeholder="Tulis isi artikel di sini..." required></textarea>
+                    </div>
+                    <div class="input-group">
+                        <label for="gambar">Gambar Utama (Opsional)</label>
+                        <input type="file" id="gambar" name="gambar" accept="image/*" style="padding: 0.5rem;">
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="simpanArtikel()">Simpan Artikel</button>
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='artikel.html'">Batal</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <script>
+        function simpanArtikel() {
+            const judul = document.getElementById('judul').value;
+            const isi = document.getElementById('isi').value;
+            
+            if (!judul || !isi) {
+                alert('Mohon lengkapi judul dan isi artikel.');
+                return;
+            }
+            
+            alert('Artikel berhasil disimpan!');
+            window.location.href = 'artikel.html';
+        }
+    </script>
+</body>
+</html>
+

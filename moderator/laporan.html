@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Konten | Kindly Moderator</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Laporan Masuk</span>
+            <span class="header-action">⏱️</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Penanganan Cepat</span>
+                <h1>Tinjau laporan dari user untuk menjaga komunitas tetap aman</h1>
+                <div class="meta-info">
+                    <span>⏰ Terbaru 2 menit lalu</span>
+                    <span>🛡️ 5 laporan terselesaikan hari ini</span>
+                </div>
+            </section>
+
+            <section class="table-card">
+                <h2 class="section-title">Laporan Pengguna</h2>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td data-label="Pelapor">@rani19</td>
+                            <td data-label="Terkait">Komentar pada cerita #2311</td>
+                            <td data-label="Alasan">Mengandung body shaming</td>
+                            <td data-label="Status"><span class="status-badge warning">Baru</span></td>
+                            <td data-label="Aksi"><a class="btn btn-outline" href="tindak.html">Tindak</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Pelapor">@dimas_k</td>
+                            <td data-label="Terkait">Cerita "Teman Jadi Lawan"</td>
+                            <td data-label="Alasan">Menyebut identitas lengkap</td>
+                            <td data-label="Status"><span class="status-badge danger">Perlu tindakan</span></td>
+                            <td data-label="Aksi"><a class="btn btn-outline" href="tindak.html">Tindak</a></td>
+                        </tr>
+                        <tr>
+                            <td data-label="Pelapor">@sahabatKindly</td>
+                            <td data-label="Terkait">Artikel "Cara Menghadapi Haters"</td>
+                            <td data-label="Alasan">Bahasa terlalu keras</td>
+                            <td data-label="Status"><span class="status-badge success">Selesai</span></td>
+                            <td data-label="Aksi"><a class="btn btn-outline" href="arsip.html">Arsip</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="list-stack">
+                <article class="card">
+                    <h3>Tindakan Cepat</h3>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="showSuspendConfirm()">Suspend Sementara</button>
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='ruang-chat.html'">Hubungi User</button>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3>Catatan Moderator</h3>
+                    <p>Gunakan bahasa empatik dan ajak user melaporkan jika menemukan hal serupa. Catat detail tindakan untuk transparansi.</p>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📬</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="verifikasi.html">
+            <span class="icon">✅</span>
+            <span>Verifikasi</span>
+        </a>
+        <a class="nav-item active" href="laporan.html" aria-current="page">
+            <span class="icon">🚨</span>
+            <span>Laporan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <!-- Popup Konfirmasi Suspend -->
+    <div id="suspend-popup" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 1000; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 2rem; border-radius: 20px; max-width: 400px; margin: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+            <h3 style="margin: 0 0 1rem 0;">Konfirmasi Suspend</h3>
+            <p style="margin: 0 0 1.5rem 0; color: #46566d;">Apakah Anda yakin ingin melakukan suspend sementara pada user ini?</p>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="btn btn-primary" type="button" onclick="confirmSuspend()" style="flex: 1;">Ya, Suspend</button>
+                <button class="btn btn-outline" type="button" onclick="closeSuspendPopup()" style="flex: 1;">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showSuspendConfirm() {
+            document.getElementById('suspend-popup').style.display = 'flex';
+        }
+
+        function closeSuspendPopup() {
+            document.getElementById('suspend-popup').style.display = 'none';
+        }
+
+        function confirmSuspend() {
+            alert('User berhasil di-suspend sementara.');
+            closeSuspendPopup();
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Remaja | Kindly</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/dashboard.js" defer></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Kindly User</span>
+            <span class="header-action" id="userGreeting">Halo!</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Selamat Datang</span>
+                <h1 id="heroGreeting">Halo! Yuk sebarkan kebaikan hari ini ✨</h1>
+                <p>Kami menyiapkan rekomendasi artikel, cerita, dan kampanye terbaru agar kamu terus menginspirasi teman-temanmu.</p>
+                <div class="meta-info">
+                    <span>🔥 3 cerita baru dari komunitas</span>
+                    <span>📚 2 artikel pilihan buat kamu</span>
+                    <span>🎯 Kampanye #TemanBaik masih aktif</span>
+                </div>
+            </section>
+
+            <section class="stats-row">
+                <div class="stat-chip">
+                    <span>Kisah Kamu</span>
+                    <strong>4</strong>
+                    <small>Sudah dipublikasikan</small>
+                </div>
+                <div class="stat-chip">
+                    <span>Artikel Favorit</span>
+                    <strong>9</strong>
+                    <small>Tersimpan di perpustakaanmu</small>
+                </div>
+                <div class="stat-chip">
+                    <span>Kampanye Diikuti</span>
+                    <strong>3</strong>
+                    <small>Status aktif</small>
+                </div>
+            </section>
+
+            <section class="list-stack">
+                <h2 class="section-title">Rekomendasi Untuk Kamu</h2>
+                <article class="card">
+                    <span class="tag">Artikel</span>
+                    <h3>Mengelola Rasa Cemas Saat Bertemu Perundung</h3>
+                    <p>Belajar teknik pernapasan dan afirmasi positif bersama mentor Kindly.</p>
+                    <button class="btn btn-outline" onclick="window.location.href='artikel.html'" style="margin-top: 0.8rem;">Baca Sekarang</button>
+                </article>
+                <article class="card">
+                    <span class="tag">Cerita</span>
+                    <h3>Temukan Support Group Sekolah</h3>
+                    <p>Komunitas sekolah yang membentuk tim pendengar agar semua merasa didengar.</p>
+                    <button class="btn btn-outline" onclick="window.location.href='cerita.html'" style="margin-top: 0.8rem;">Baca Cerita</button>
+                </article>
+                <article class="card">
+                    <span class="tag">Kampanye</span>
+                    <h3>Tantangan 7 Hari Kedamaian</h3>
+                    <p>Aksi kecil yang berdampak besar untuk teman di sekitar kamu.</p>
+                    <button class="btn btn-outline" onclick="window.location.href='kampanye.html'" style="margin-top: 0.8rem;">Lihat Kampanye</button>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item active" href="dashboard.html" aria-current="page">
+            <span class="icon">🏠</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📰</span>
+            <span>Artikel</span>
+        </a>
+        <a class="nav-item" href="cerita.html">
+            <span class="icon">📖</span>
+            <span>Cerita</span>
+        </a>
+        <a class="nav-item" href="kampanye.html">
+            <span class="icon">📣</span>
+            <span>Kampanye</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Pengguna | Kindly Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Edit Pengguna</span>
+            <a class="header-action" href="pengguna.html">← Kembali</a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Edit Data</span>
+                <h1>Edit informasi pengguna</h1>
+                <p>Perbarui data pengguna sesuai kebutuhan.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Informasi Pengguna</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label for="nama-lengkap">Nama Lengkap</label>
+                        <input type="text" id="nama-lengkap" name="nama-lengkap" value="Lisa Moderator" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" value="@lisa_mod" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" value="lisa@kindly.id" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="role">Role</label>
+                        <select id="role" name="role">
+                            <option>User</option>
+                            <option selected>Moderator</option>
+                            <option>Admin</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="status">Status</label>
+                        <select id="status" name="status">
+                            <option>Aktif</option>
+                            <option selected>Perlu Training</option>
+                            <option>Ditandai</option>
+                            <option>Diblokir</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="telepon">Nomor Telepon</label>
+                        <input type="tel" id="telepon" name="telepon" value="081234567890">
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="simpanPerubahan()">Simpan Perubahan</button>
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='pengguna.html'">Batal</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <!-- Popup Notifikasi -->
+    <div id="notif-popup" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 1001; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 2rem; border-radius: 20px; max-width: 400px; margin: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3); text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">✅</div>
+            <h3 style="margin: 0 0 0.5rem 0;">Berhasil!</h3>
+            <p id="notif-message" style="margin: 0 0 1.5rem 0; color: #46566d;">Data pengguna berhasil diubah.</p>
+            <button class="btn btn-primary" type="button" onclick="tutupNotif()" style="width: 100%;">Tutup</button>
+        </div>
+    </div>
+
+    <script>
+        function simpanPerubahan() {
+            // Tampilkan popup notifikasi
+            document.getElementById('notif-popup').style.display = 'flex';
+        }
+
+        function tutupNotif() {
+            document.getElementById('notif-popup').style.display = 'none';
+            // Redirect ke halaman pengguna setelah notifikasi
+            setTimeout(() => {
+                window.location.href = 'pengguna.html';
+            }, 300);
+        }
+    </script>
+</body>
+</html>
+

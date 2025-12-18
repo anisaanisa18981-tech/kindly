@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tindak Pengguna | Kindly Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Tindak Pengguna</span>
+            <a class="header-action" href="pengguna.html">← Kembali</a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Tindakan</span>
+                <h1>Ambil tindakan terhadap pengguna</h1>
+                <p>Pilih tindakan yang sesuai untuk pengguna yang melanggar aturan.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Informasi Pengguna</h2>
+                <div class="meta-info">
+                    <strong>Nama:</strong> Rendra Putra<br>
+                    <strong>Email:</strong> rendra@kindly.id<br>
+                    <strong>Status:</strong> <span class="status-badge danger">Ditandai</span>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Pilih Tindakan</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label for="tindakan">Jenis Tindakan</label>
+                        <select id="tindakan" name="tindakan">
+                            <option>Peringatan</option>
+                            <option>Suspend Sementara (3 hari)</option>
+                            <option>Suspend Sementara (7 hari)</option>
+                            <option>Suspend Sementara (30 hari)</option>
+                            <option>Blokir Permanen</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="alasan">Alasan Tindakan</label>
+                        <textarea id="alasan" name="alasan" rows="4" placeholder="Jelaskan alasan tindakan yang diambil..."></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="terapkanTindakan()">Terapkan Tindakan</button>
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='pengguna.html'">Batal</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <script>
+        function terapkanTindakan() {
+            const tindakan = document.getElementById('tindakan').value;
+            const alasan = document.getElementById('alasan').value;
+            
+            if (!alasan) {
+                alert('Mohon isi alasan tindakan.');
+                return;
+            }
+            
+            alert('Tindakan berhasil diterapkan!');
+            window.location.href = 'pengguna.html';
+        }
+    </script>
+</body>
+</html>
+

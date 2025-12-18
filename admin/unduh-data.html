@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unduh Data | Kindly Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Unduh Data</span>
+            <a class="header-action" href="pengguna.html">← Kembali</a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Ekspor Data</span>
+                <h1>Unduh data pengguna dalam berbagai format</h1>
+                <p>Pilih format file dan periode data yang ingin diunduh.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Pilih Format & Periode</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label for="format">Format File</label>
+                        <select id="format" name="format">
+                            <option>Excel (.xlsx)</option>
+                            <option>CSV (.csv)</option>
+                            <option>PDF (.pdf)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="kategori">Kategori Pengguna</label>
+                        <select id="kategori" name="kategori">
+                            <option>Semua Pengguna</option>
+                            <option>Admin</option>
+                            <option>Moderator</option>
+                            <option>User Remaja</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="tanggal-awal">Tanggal Awal</label>
+                        <input type="date" id="tanggal-awal" name="tanggal-awal">
+                    </div>
+                    <div class="input-group">
+                        <label for="tanggal-akhir">Tanggal Akhir</label>
+                        <input type="date" id="tanggal-akhir" name="tanggal-akhir">
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="unduhData()">Unduh Data</button>
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='pengguna.html'">Batal</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Riwayat Unduhan</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>09 Nov 2025 — Data semua pengguna (Excel) - 8.240 record</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>05 Nov 2025 — Data moderator (CSV) - 24 record</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <script>
+        function unduhData() {
+            alert('Data sedang diproses. File akan diunduh dalam beberapa saat...');
+            // Simulasi unduh
+            setTimeout(() => {
+                alert('Data berhasil diunduh!');
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
+

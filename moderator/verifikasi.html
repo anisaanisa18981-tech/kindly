@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verifikasi Konten | Kindly Moderator</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Verifikasi</span>
+            <span class="header-action">#24112025</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Detail Kiriman</span>
+                <h1>Berani Berkata Tidak</h1>
+                <div class="meta-info">
+                    <span>Tipe: Cerita Positif</span>
+                    <span>Pengirim: @ayudia</span>
+                    <span>Dikirim: 09 Nov 2025 - 09:21</span>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Isi Cerita</h2>
+                <p>“Awalnya aku selalu mengiyakan ajakan teman walau tidak nyaman. Setelah ikut Kindly Talks, aku belajar tentang batasan diri. Minggu ini aku coba bilang ‘maaf, aku tidak nyaman’ saat diajak mengejek teman lain. Teman-temanku justru mendukung dan minta maaf. Aku bangga pada diriku sendiri.”</p>
+                <p>“Semoga cerita ini membantu teman lain berani bersuara dan bilang tidak pada hal yang membuat kita tidak nyaman.”</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Catatan Moderator</h2>
+                <div class="input-group">
+                    <label for="catatan">Pesan ke pengirim (opsional)</label>
+                    <textarea id="catatan" rows="4" placeholder="Berikan apresiasi singkat atau masukan jika perlu revisi..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="button" onclick="showConfirmSetujui()">Setujui & Publikasikan</button>
+                    <button class="btn btn-outline" type="button" onclick="window.location.href='minta-revisi.html'">Minta Revisi</button>
+                    <button class="btn btn-outline" type="button" onclick="showConfirmTolak()" style="border-color:#ff9e9e; color:#c0392b;">Tolak</button>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Checklist Moderasi</h2>
+                <ul style="margin:0; padding-left:1.1rem; color:#46566d;">
+                    <li>Tidak memuat kata kasar atau ujaran kebencian.</li>
+                    <li>Tidak menyebut identitas pelaku maupun korban lain.</li>
+                    <li>Mengandung pesan positif atau edukatif.</li>
+                    <li>Sesuai panduan komunitas Kindly.</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📬</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item active" href="verifikasi.html" aria-current="page">
+            <span class="icon">✅</span>
+            <span>Verifikasi</span>
+        </a>
+        <a class="nav-item" href="laporan.html">
+            <span class="icon">🚨</span>
+            <span>Laporan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <!-- Popup Konfirmasi Setujui -->
+    <div id="confirm-setujui-popup" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 1000; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 2rem; border-radius: 20px; max-width: 400px; margin: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+            <h3 style="margin: 0 0 1rem 0;">Konfirmasi Setujui</h3>
+            <p style="margin: 0 0 1.5rem 0; color: #46566d;">Apakah Anda yakin ingin menyetujui dan mempublikasikan konten ini?</p>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="btn btn-primary" type="button" onclick="confirmSetujui()" style="flex: 1;">Ya, Setujui</button>
+                <button class="btn btn-outline" type="button" onclick="closeConfirmSetujui()" style="flex: 1;">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup Konfirmasi Tolak -->
+    <div id="confirm-tolak-popup" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 1000; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 2rem; border-radius: 20px; max-width: 400px; margin: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+            <h3 style="margin: 0 0 1rem 0; color: #c0392b;">Konfirmasi Tolak</h3>
+            <p style="margin: 0 0 1.5rem 0; color: #46566d;">Apakah Anda yakin ingin menolak konten ini? Tindakan ini tidak dapat dibatalkan.</p>
+            <div style="display: flex; gap: 0.5rem;">
+                <button class="btn btn-outline" type="button" onclick="confirmTolak()" style="flex: 1; border-color:#ff9e9e; color:#c0392b;">Ya, Tolak</button>
+                <button class="btn btn-outline" type="button" onclick="closeConfirmTolak()" style="flex: 1;">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup Status -->
+    <div id="status-popup" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 1001; align-items: center; justify-content: center;">
+        <div style="background: white; padding: 2rem; border-radius: 20px; max-width: 400px; margin: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3); text-align: center;">
+            <div id="status-icon" style="font-size: 3rem; margin-bottom: 1rem;">✅</div>
+            <h3 id="status-title" style="margin: 0 0 0.5rem 0;">Status</h3>
+            <p id="status-message" style="margin: 0 0 1.5rem 0; color: #46566d;">Pesan status</p>
+            <button class="btn btn-primary" type="button" onclick="closeStatusPopup()" style="width: 100%;">Tutup</button>
+        </div>
+    </div>
+
+    <script>
+        function showConfirmSetujui() {
+            document.getElementById('confirm-setujui-popup').style.display = 'flex';
+        }
+
+        function closeConfirmSetujui() {
+            document.getElementById('confirm-setujui-popup').style.display = 'none';
+        }
+
+        function confirmSetujui() {
+            closeConfirmSetujui();
+            // Tampilkan popup status setelah konfirmasi
+            setTimeout(() => {
+                showStatusPopup('✅', 'Berhasil Disetujui', 'Konten berhasil disetujui dan dipublikasikan. Konten sekarang dapat dilihat oleh komunitas.');
+            }, 300);
+        }
+
+        function showConfirmTolak() {
+            document.getElementById('confirm-tolak-popup').style.display = 'flex';
+        }
+
+        function closeConfirmTolak() {
+            document.getElementById('confirm-tolak-popup').style.display = 'none';
+        }
+
+        function confirmTolak() {
+            closeConfirmTolak();
+            // Tampilkan popup status setelah konfirmasi
+            setTimeout(() => {
+                showStatusPopup('❌', 'Konten Ditolak', 'Konten telah ditolak dan tidak akan dipublikasikan. Pengirim akan menerima notifikasi.');
+            }, 300);
+        }
+
+        function showStatusPopup(icon, title, message) {
+            document.getElementById('status-icon').textContent = icon;
+            document.getElementById('status-title').textContent = title;
+            document.getElementById('status-message').textContent = message;
+            document.getElementById('status-popup').style.display = 'flex';
+        }
+
+        function closeStatusPopup() {
+            document.getElementById('status-popup').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
+

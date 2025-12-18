@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampanye Anti-Bullying | Kindly</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Kampanye</span>
+            <span class="header-action">📣</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Gerakan Digital</span>
+                <h1>Ikut Bergerak Lawan Bullying</h1>
+                <p>Pilih kampanye yang sesuai denganmu, ajak teman, dan bagikan konten positif ke media sosial.</p>
+                <div class="meta-info">
+                    <span>📣 4 kampanye aktif</span>
+                    <span>🤝 1.240 partisipan</span>
+                </div>
+            </section>
+
+            <section class="list-stack">
+                <article class="card">
+                    <span class="tag">#KindlyCare</span>
+                    <h3>7 Hari Saling Menguatkan</h3>
+                    <p>Selesaikan misi harian: ucapkan apresiasi, kirim pesan dukungan, dan laporkan jika melihat bullying.</p>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem;">
+                        <button class="btn btn-primary" type="button" onclick="window.location.href='gabung-kampanye.html'">Gabung Kampanye</button>
+                        <button class="btn-love" data-love-id="kampanye1" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">245</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="card">
+                    <span class="tag">#TemanBaik</span>
+                    <h3>Poster Anti-Bullying Sekolah</h3>
+                    <p>Buat poster digital dan sebar ke grup kelasmu menggunakan template Kindly.</p>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem;">
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='lihat-detail.html'">Lihat Detail</button>
+                        <button class="btn-love" data-love-id="kampanye2" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">189</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="card">
+                    <span class="tag">#StopBullying</span>
+                    <h3>Laporkan, Jangan Diam</h3>
+                    <p>Saluran pengaduan anonim yang terhubung langsung ke moderator dan konselor.</p>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem;">
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='laporkan-sekarang.html'">Laporkan Sekarang</button>
+                        <button class="btn-love" data-love-id="kampanye3" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">312</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="card">
+                    <span class="tag">#KindlyTalks</span>
+                    <h3>Live Sharing dengan Mentor</h3>
+                    <p>Sesi bulanan bersama psikolog dan alumni survivor bullying yang siap berbagi strategi bertahan.</p>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem;">
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='daftar-sesi.html'">Daftar Sesi</button>
+                        <button class="btn-love" data-love-id="kampanye4" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">156</span>
+                        </button>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <style>
+        .btn-love {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            transition: all 0.2s ease;
+            font-size: 1rem;
+        }
+        .btn-love:hover {
+            background: rgba(255, 214, 224, 0.3);
+        }
+        .btn-love.loved .love-icon {
+            filter: grayscale(0);
+        }
+        .btn-love:not(.loved) .love-icon {
+            filter: grayscale(1);
+        }
+        .btn-love.loved .love-icon::before {
+            content: '❤️';
+        }
+        .btn-love:not(.loved) .love-icon::before {
+            content: '🤍';
+        }
+        .love-icon {
+            font-size: 1.2rem;
+            transition: transform 0.2s ease;
+        }
+        .btn-love.loved .love-icon {
+            transform: scale(1.2);
+        }
+        .love-count {
+            font-weight: 600;
+            color: #2f3a4a;
+        }
+        .btn-love.loved .love-count {
+            color: #c0392b;
+        }
+    </style>
+    <script>
+        function toggleLove(btn) {
+            const isLoved = btn.classList.contains('loved');
+            const countEl = btn.querySelector('.love-count');
+            let count = parseInt(countEl.textContent);
+
+            if (isLoved) {
+                btn.classList.remove('loved');
+                count--;
+            } else {
+                btn.classList.add('loved');
+                count++;
+            }
+            countEl.textContent = count;
+        }
+    </script>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">🏠</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📰</span>
+            <span>Artikel</span>
+        </a>
+        <a class="nav-item" href="cerita.html">
+            <span class="icon">📖</span>
+            <span>Cerita</span>
+        </a>
+        <a class="nav-item active" href="kampanye.html" aria-current="page">
+            <span class="icon">📣</span>
+            <span>Kampanye</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel Edukasi | Kindly</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Artikel</span>
+            <span class="header-action">📚</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Perpustakaan Kindly</span>
+                <h1>Artikel Edukatif & Inspiratif</h1>
+                <p>Pilih topik yang ingin kamu pelajari dan temukan dukungan dari mentor serta komunitas Kindly.</p>
+                <div class="meta-info">
+                    <span>🔍 24 artikel siap dibaca</span>
+                    <span>📝 Ditulis relawan & praktisi</span>
+                </div>
+            </section>
+
+            <section class="list-stack">
+                <h2 class="section-title">Kategori Populer</h2>
+                <article class="card">
+                    <span class="tag">Dasar</span>
+                    <h3>Memahami Bullying</h3>
+                    <p>Kenali definisi, jenis, dan dampak bullying agar kamu siap membantu teman.</p>
+                    <button class="btn btn-outline" onclick="window.location.href='artikel-detail.html'">Lihat 8 Artikel</button>
+                </article>
+                <article class="card">
+                    <span class="tag">Mental Health</span>
+                    <h3>Bangun Ketahanan Diri</h3>
+                    <p>Temukan cara merawat kesehatan mental dan dukungan positif sehari-hari.</p>
+                    <button class="btn btn-outline" onclick="window.location.href='artikel-detail.html'">Lihat 6 Artikel</button>
+                </article>
+                <article class="card">
+                    <span class="tag">Komunitas</span>
+                    <h3>Jadi Teman Penolong</h3>
+                    <p>Belajar menjadi pendengar yang baik dan membantu teman yang butuh dukungan.</p>
+                    <button class="btn btn-outline" onclick="window.location.href='artikel-detail.html'">Lihat 5 Artikel</button>
+                </article>
+            </section>
+
+            <section class="list-stack">
+                <h2 class="section-title">Artikel Terbaru</h2>
+                <article class="card">
+                    <span class="tag">Mental Health</span>
+                    <h3>Menulis Jurnal untuk Mengelola Emosi</h3>
+                    <p>Langkah sederhana menulis jurnal agar kamu lebih memahami emosi sendiri.</p>
+                    <small>Ditulis oleh: Kak Lita (Psikolog)</small>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem; align-items: center;">
+                        <button class="btn btn-outline" onclick="window.location.href='artikel-detail.html'">Lihat Artikel</button>
+                        <button class="btn-love" data-love-id="artikel1" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">87</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="card">
+                    <span class="tag">Komunitas</span>
+                    <h3>Bangun Tim Support Sekolahmu</h3>
+                    <p>Inisiatif komunitas Kindly yang bisa kamu tiru bersama OSIS dan ekstrakurikuler.</p>
+                    <small>Ditulis oleh: Relawan Kindly</small>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem; align-items: center;">
+                        <button class="btn btn-outline" onclick="window.location.href='artikel-detail.html'">Lihat Artikel</button>
+                        <button class="btn-love" data-love-id="artikel2" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">124</span>
+                        </button>
+                    </div>
+                </article>
+                <article class="card">
+                    <span class="tag">Tips Praktis</span>
+                    <h3>Mengatur Media Sosial Jadi Ruang Aman</h3>
+                    <p>Panduan mengatur privasi dan berinteraksi positif di media sosial.</p>
+                    <small>Ditulis oleh: Kak Zizi (Moderator)</small>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem; align-items: center;">
+                        <button class="btn btn-outline" onclick="window.location.href='artikel-detail.html'">Lihat Artikel</button>
+                        <button class="btn-love" data-love-id="artikel3" onclick="toggleLove(this)">
+                            <span class="love-icon">🤍</span>
+                            <span class="love-count">95</span>
+                        </button>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <style>
+        .btn-love {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            transition: all 0.2s ease;
+            font-size: 1rem;
+        }
+        .btn-love:hover {
+            background: rgba(255, 214, 224, 0.3);
+        }
+        .btn-love.loved .love-icon {
+            filter: grayscale(0);
+        }
+        .btn-love:not(.loved) .love-icon {
+            filter: grayscale(1);
+        }
+        .btn-love.loved .love-icon::before {
+            content: '❤️';
+        }
+        .btn-love:not(.loved) .love-icon::before {
+            content: '🤍';
+        }
+        .love-icon {
+            font-size: 1.2rem;
+            transition: transform 0.2s ease;
+        }
+        .btn-love.loved .love-icon {
+            transform: scale(1.2);
+        }
+        .love-count {
+            font-weight: 600;
+            color: #2f3a4a;
+        }
+        .btn-love.loved .love-count {
+            color: #c0392b;
+        }
+    </style>
+    <script>
+        function toggleLove(btn) {
+            const isLoved = btn.classList.contains('loved');
+            const countEl = btn.querySelector('.love-count');
+            let count = parseInt(countEl.textContent);
+
+            if (isLoved) {
+                btn.classList.remove('loved');
+                count--;
+            } else {
+                btn.classList.add('loved');
+                count++;
+            }
+            countEl.textContent = count;
+        }
+    </script>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">🏠</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item active" href="artikel.html" aria-current="page">
+            <span class="icon">📰</span>
+            <span>Artikel</span>
+        </a>
+        <a class="nav-item" href="cerita.html">
+            <span class="icon">📖</span>
+            <span>Cerita</span>
+        </a>
+        <a class="nav-item" href="kampanye.html">
+            <span class="icon">📣</span>
+            <span>Kampanye</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+

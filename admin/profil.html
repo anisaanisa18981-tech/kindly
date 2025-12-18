@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Admin | Kindly</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Profil Admin</span>
+            <a class="header-action" href="profil.html" style="display: flex; align-items: center; gap: 0.4rem;">
+                <span style="width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--pink)); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; color: white; font-weight: 600;">DR</span>
+            </a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Halo, Daffa Rahman 🌸</span>
+                <h1>Kelola informasi akun admin</h1>
+                <p>Pastikan profil tetap terbaru untuk aktivitas administrasi yang optimal.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Foto Profil</h2>
+                <div class="list-stack">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--pink)); display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white; box-shadow: var(--shadow);">
+                            DR
+                        </div>
+                        <div style="flex: 1;">
+                            <div class="input-group">
+                                <label for="foto-profil">Unggah Foto Profil</label>
+                                <input type="file" id="foto-profil" name="foto-profil" accept="image/*" style="padding: 0.5rem;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Informasi Pribadi</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" value="Daffa Rahman">
+                    </div>
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" value="@daffa_admin">
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" value="daffa@kindly.id">
+                    </div>
+                    <div class="input-group">
+                        <label>Nomor Telepon</label>
+                        <input type="tel" value="081234567890">
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button">Simpan Perubahan</button>
+                        <button class="btn btn-outline" type="button">Batal</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Keamanan</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label>Password Saat Ini</label>
+                        <input type="password" value="••••••••" readonly>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-outline" type="button">Ubah Password</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Riwayat Aktivitas</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>09 Nov 2025 — Menambahkan moderator baru (@lisa_mod).</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>08 Nov 2025 — Memperbarui logo Kindly.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>07 Nov 2025 — Menghapus kampanye #SpeakUp lama.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Statistik Admin</h2>
+                <div class="stats-grid">
+                    <article class="stat-item">
+                        <span class="stat-label">Moderator Ditambahkan</span>
+                        <strong class="stat-value">12</strong>
+                    </article>
+                    <article class="stat-item">
+                        <span class="stat-label">Konten Dikelola</span>
+                        <strong class="stat-value">156</strong>
+                    </article>
+                    <article class="stat-item">
+                        <span class="stat-label">Pengaturan Diubah</span>
+                        <strong class="stat-value">8</strong>
+                    </article>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="form-actions">
+                    <button class="btn btn-outline" type="button" onclick="window.location.href='../login.html'" style="border-color: #ff9e9e; color: #c0392b; width: 100%;">Keluar (Logout)</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item active" href="profil.html" aria-current="page">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+

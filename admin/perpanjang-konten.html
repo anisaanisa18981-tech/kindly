@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpanjang Konten | Kindly Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Perpanjang Konten</span>
+            <a class="header-action" href="artikel.html">← Kembali</a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Perpanjang Masa Aktif</span>
+                <h1>Perpanjang periode kampanye atau artikel</h1>
+                <p>Atur tanggal berakhir baru untuk konten yang akan habis masa aktifnya.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Informasi Konten</h2>
+                <div class="meta-info">
+                    <strong>Judul:</strong> Gerakan 7 Hari Saling Menguatkan<br>
+                    <strong>Tipe:</strong> Kampanye<br>
+                    <strong>Tanggal Mulai:</strong> 01 Nov 2025<br>
+                    <strong>Tanggal Berakhir:</strong> 15 Nov 2025 <span class="status-badge danger">Hampir berakhir</span>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Perpanjang Periode</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label for="tanggal-baru">Tanggal Berakhir Baru</label>
+                        <input type="date" id="tanggal-baru" name="tanggal-baru" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="alasan">Alasan Perpanjangan</label>
+                        <textarea id="alasan" name="alasan" rows="4" placeholder="Jelaskan alasan perpanjangan periode..."></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button" onclick="perpanjangKonten()">Perpanjang Konten</button>
+                        <button class="btn btn-outline" type="button" onclick="window.location.href='artikel.html'">Batal</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+
+    <script>
+        function perpanjangKonten() {
+            const tanggalBaru = document.getElementById('tanggal-baru').value;
+            
+            if (!tanggalBaru) {
+                alert('Mohon pilih tanggal berakhir baru.');
+                return;
+            }
+            
+            alert('Periode konten berhasil diperpanjang!');
+            window.location.href = 'artikel.html';
+        }
+    </script>
+</body>
+</html>
+

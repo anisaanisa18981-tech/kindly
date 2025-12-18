@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk | Kindly</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/auth.js" defer></script>
+</head>
+<body>
+    <main class="auth-wrapper">
+        <section class="auth-card">
+            <a class="logo" href="index.html">Kindly</a>
+            <h1>Selamat Datang Kembali</h1>
+            <p>Masuk untuk melanjutkan pengalaman berbagi kebaikan dan mendukung komunitas anti-bullying.</p>
+            <form class="auth-form" id="loginForm" action="#" method="post">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Masukkan username" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="nama@mail.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Kata Sandi</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+                <div class="input-group">
+                    <label for="role">Masuk sebagai</label>
+                    <select id="role" name="role">
+                        <option value="user">Remaja (User)</option>
+                        <option value="moderator">Moderator</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+                <div id="errorMessage" class="error-message" style="display: none; color: #e74c3c; margin-bottom: 1rem; padding: 0.75rem; background: #fee; border-radius: 8px; font-size: 0.9rem;"></div>
+                <button type="submit" class="btn btn-primary" aria-label="Masuk ke dashboard">Masuk</button>
+            </form>
+            <div class="form-footer">
+                Belum punya akun? <a href="register.html">Daftar sekarang</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+

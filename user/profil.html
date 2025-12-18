@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pengguna | Kindly</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Profil</span>
+            <span class="header-action">⚙️</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Halo, Nabila Aulia 🌸</span>
+                <h1>Kelola informasi akun dan preferensimu</h1>
+                <p>Pastikan profil tetap terbaru agar Kindly bisa memberi rekomendasi yang relevan.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Foto Profil</h2>
+                <div class="list-stack">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--pink)); display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white; box-shadow: var(--shadow);">
+                            NA
+                        </div>
+                        <div style="flex: 1;">
+                            <div class="input-group">
+                                <label for="foto-profil">Unggah Foto Profil</label>
+                                <input type="file" id="foto-profil" name="foto-profil" accept="image/*" style="padding: 0.5rem;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Informasi Pribadi</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" value="Nabila Aulia Pratama">
+                    </div>
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" value="@nabila.kindly">
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" value="nabila@kindly.id">
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button">Simpan Perubahan</button>
+                        <button class="btn btn-outline" type="button">Batal</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Preferensi & Keamanan</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label>Topik Favorit</label>
+                        <input type="text" value="Mental Health, Komunitas, Tips Praktis">
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" value="••••••••">
+                    </div>
+                    <div class="input-group">
+                        <label>Notifikasi</label>
+                        <select>
+                            <option>Aktif - Email & Push</option>
+                            <option>Aktif - Email saja</option>
+                            <option>Aktif - Push saja</option>
+                            <option>Tidak aktif</option>
+                        </select>
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-outline" type="button">Ubah Password</button>
+                        <button class="btn btn-outline" type="button">Kelola Notifikasi</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Riwayat Aktivitas</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>08 Nov 2025 — Mengirim cerita "Berani Mengatakan Tidak".</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>04 Nov 2025 — Mengikuti kampanye #KindlyCare dan menyelesaikan 5 misi.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>26 Okt 2025 — Menyimpan artikel "Sehat Mental di Era Digital".</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="form-actions">
+                    <button class="btn btn-outline" type="button" onclick="window.location.href='../login.html'" style="border-color: #ff9e9e; color: #c0392b;">Keluar (Logout)</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">🏠</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="artikel.html">
+            <span class="icon">📰</span>
+            <span>Artikel</span>
+        </a>
+        <a class="nav-item" href="cerita.html">
+            <span class="icon">📖</span>
+            <span>Cerita</span>
+        </a>
+        <a class="nav-item" href="kampanye.html">
+            <span class="icon">📣</span>
+            <span>Kampanye</span>
+        </a>
+        <a class="nav-item active" href="profil.html" aria-current="page">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+

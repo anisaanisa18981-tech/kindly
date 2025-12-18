@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Moderator | Kindly</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Profil Moderator</span>
+            <span class="header-action">Kak Fajar</span>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Halo, Fajar Pratama 🌸</span>
+                <h1>Kelola informasi akun moderator</h1>
+                <p>Pastikan profil tetap terbaru untuk aktivitas moderasi yang optimal.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Foto Profil</h2>
+                <div class="list-stack">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div style="width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--pink)); display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white; box-shadow: var(--shadow);">
+                            FP
+                        </div>
+                        <div style="flex: 1;">
+                            <div class="input-group">
+                                <label for="foto-profil">Unggah Foto Profil</label>
+                                <input type="file" id="foto-profil" name="foto-profil" accept="image/*" style="padding: 0.5rem;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Informasi Pribadi</h2>
+                <div class="list-stack">
+                    <div class="input-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" value="Fajar Pratama">
+                    </div>
+                    <div class="input-group">
+                        <label>Username</label>
+                        <input type="text" value="@fajar_mod">
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" value="fajar@kindly.id">
+                    </div>
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="button">Simpan Perubahan</button>
+                        <button class="btn btn-outline" type="button">Batal</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="section-title">Riwayat Aktivitas</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>09 Nov 2025 — Menyetujui cerita "Pelukan dari Teman Lama".</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>08 Nov 2025 — Menolak artikel "Tips Menghadapi Haters" (perlu revisi bahasa).</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span></span>
+                        <p>07 Nov 2025 — Menyelesaikan 5 laporan pengguna.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="form-actions">
+                    <button class="btn btn-outline" type="button" onclick="window.location.href='../login.html'" style="border-color: #ff9e9e; color: #c0392b;">Keluar (Logout)</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📬</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="verifikasi.html">
+            <span class="icon">✅</span>
+            <span>Verifikasi</span>
+        </a>
+        <a class="nav-item" href="laporan.html">
+            <span class="icon">🚨</span>
+            <span>Laporan</span>
+        </a>
+        <a class="nav-item active" href="profil.html" aria-current="page">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel & Kampanye | Kindly Admin</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="mobile-header">
+            <span class="brand">Konten Publik</span>
+            <a class="header-action" href="profil.html" style="display: flex; align-items: center; gap: 0.4rem;">
+                <span style="width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--pink)); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; color: white; font-weight: 600;">DR</span>
+            </a>
+        </header>
+
+        <main class="page-content">
+            <section class="hero">
+                <span class="badge">Kelola Konten</span>
+                <h1>Tambah, edit, atau arsip artikel dan kampanye</h1>
+                <div class="meta-info">
+                    <span>🗂️ 412 artikel aktif</span>
+                    <span>📣 18 kampanye aktif</span>
+                </div>
+            </section>
+
+            <section class="form-actions">
+                <button class="btn btn-primary" type="button" onclick="window.location.href='tambah-artikel.html'">Tambah Artikel</button>
+                <button class="btn btn-outline" type="button" onclick="window.location.href='tambah-kampanye.html'">Tambah Kampanye</button>
+            </section>
+
+            <section class="table-card">
+                <h2 class="section-title">Daftar Konten</h2>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td data-label="Judul">Menemukan Rasa Aman di Sekolah</td>
+                            <td data-label="Kategori">Edukasi</td>
+                            <td data-label="Tipe">Artikel</td>
+                            <td data-label="Status"><span class="status-badge success">Publik</span></td>
+                            <td data-label="Aksi">
+                                <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+                                    <a class="btn btn-outline" href="kelola-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Kelola</a>
+                                    <a class="btn btn-outline" href="edit-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Edit</a>
+                                    <a class="btn btn-outline" href="perpanjang-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Perpanjang</a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td data-label="Judul">#TemanBaik: Kelas Empati</td>
+                            <td data-label="Kategori">Komunitas</td>
+                            <td data-label="Tipe">Kampanye</td>
+                            <td data-label="Status"><span class="status-badge warning">Aktif</span></td>
+                            <td data-label="Aksi">
+                                <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+                                    <a class="btn btn-outline" href="kelola-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Kelola</a>
+                                    <a class="btn btn-outline" href="edit-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Edit</a>
+                                    <a class="btn btn-outline" href="perpanjang-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Perpanjang</a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td data-label="Judul">Latihan Afirmasi Harian</td>
+                            <td data-label="Kategori">Mental Health</td>
+                            <td data-label="Tipe">Artikel</td>
+                            <td data-label="Status"><span class="status-badge success">Publik</span></td>
+                            <td data-label="Aksi">
+                                <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+                                    <a class="btn btn-outline" href="kelola-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Kelola</a>
+                                    <a class="btn btn-outline" href="edit-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Edit</a>
+                                    <a class="btn btn-outline" href="perpanjang-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Perpanjang</a>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td data-label="Judul">Gerakan 7 Hari Saling Menguatkan</td>
+                            <td data-label="Kategori">Kampanye</td>
+                            <td data-label="Tipe">Kampanye</td>
+                            <td data-label="Status"><span class="status-badge danger">Hampir berakhir</span></td>
+                            <td data-label="Aksi">
+                                <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+                                    <a class="btn btn-outline" href="kelola-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Kelola</a>
+                                    <a class="btn btn-outline" href="edit-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Edit</a>
+                                    <a class="btn btn-outline" href="perpanjang-konten.html" style="padding: 0.5rem 0.8rem; font-size: 0.85rem;">Perpanjang</a>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="list-stack">
+                <article class="card">
+                    <h3>Template Kampanye</h3>
+                    <ul style="margin:0; padding-left:1.1rem; color:#46566d;">
+                        <li>Tujuan utama kampanye</li>
+                        <li>Misi harian atau mingguan</li>
+                        <li>Material publikasi (poster/caption)</li>
+                        <li>Dukungan moderator dan konselor</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Konten Dijadwalkan</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span></span>
+                            <p>10 Nov — Artikel “Menghadapi Cyberbullying” siap publikasi.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span></span>
+                            <p>12 Nov — Peluncuran kampanye #KindlyTalks edisi Desember.</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+
+    <nav class="bottom-nav">
+        <a class="nav-item" href="dashboard.html">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="nav-item" href="pengguna.html">
+            <span class="icon">👥</span>
+            <span>Pengguna</span>
+        </a>
+        <a class="nav-item active" href="artikel.html" aria-current="page">
+            <span class="icon">📝</span>
+            <span>Konten</span>
+        </a>
+        <a class="nav-item" href="pengaturan.html">
+            <span class="icon">⚙️</span>
+            <span>Pengaturan</span>
+        </a>
+        <a class="nav-item" href="profil.html">
+            <span class="icon">👤</span>
+            <span>Profil</span>
+        </a>
+    </nav>
+</body>
+</html>
+
+
+
